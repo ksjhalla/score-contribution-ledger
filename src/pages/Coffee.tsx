@@ -133,7 +133,7 @@ const PAYERS = [
   { tag: "LENDER & BRAND", title: "Pay for verified data access", body: "A lender pays for a borrower record it can underwrite against. A brand pays for anonymised aggregate attribution data it can put into CSRD/ESRS reporting." },
 ];
 
-const CHAIN = ["Farmer", "Cooperative", "Trader", "Brand", "Consumer"];
+const CHAIN = ["Farmer", "Cooperative", "Trader", "Brand"];
 const ENABLERS = ["Lender (KCB, Equity, SACCOs)", "IFC / FAO / Nandi County"];
 
 const pill = (label: string, accent = false): React.CSSProperties => ({
@@ -215,7 +215,7 @@ export default function Coffee() {
     });
     setSubmitting(false);
     if (error) {
-      setErr("Something went wrong. Email us at hello@score.xyz");
+      setErr("Something went wrong. Email us at hello@smarterfrontiers.com");
       trackEvent("demo_request_failed", { error: error.message });
       return;
     }
@@ -229,7 +229,7 @@ export default function Coffee() {
       <SEO
         title="Coffee in Nandi County — SCORE case study"
         description="SCORE's coffee pilot with Kaptumo Cooperative in Nandi County, Kenya: making the value chain between a smallholder farmer and the auction visible, verifiable and portable."
-        url="https://score-contribution-ledger.lovable.app/coffee"
+        url="https://usescore.xyz/coffee"
       />
       <style>{`
         @media (max-width: 640px) {
@@ -343,11 +343,11 @@ export default function Coffee() {
         <div style={{ ...containerStyle, textAlign: "center" }}>
           <div style={eyebrowStyle}>THE CHAIN</div>
           <h2 style={{ fontFamily: FONT_DISPLAY, fontWeight: 700, fontSize: 40, lineHeight: 1.15, margin: "0 0 14px" }}>
-            Five hands, <em style={{ fontStyle: "italic", color: COLORS.text }}>one bag of coffee.</em>
+            Four hands, <em style={{ fontStyle: "italic", color: COLORS.text }}>one bag of coffee.</em>
           </h2>
           <p style={{ fontSize: 14, color: COLORS.muted, maxWidth: 560, margin: "0 auto 28px", lineHeight: 1.7 }}>
             Every stakeholder in the chain sees the same record from a different angle — and only the slice that concerns
-            them. The pilot sandbox has a working view for each one.
+            them. The pilot sandbox has a working view for each of them, and for the lender and development partner below.
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", alignItems: "center", gap: 10, maxWidth: 760, margin: "0 auto" }}>
             {CHAIN.map((label, i) => (

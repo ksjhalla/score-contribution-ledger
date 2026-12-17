@@ -318,7 +318,7 @@ export default function Index() {
     });
     setSubmitting(false);
     if (error) {
-      setErr("Something went wrong. Email us at hello@score.xyz");
+      setErr("Something went wrong. Email us at hello@smarterfrontiers.com");
       trackEvent("demo_request_failed", { error: error.message });
       return;
     }
@@ -335,7 +335,7 @@ export default function Index() {
       <SEO
         title="SCORE — Contribution Ledger"
         description="SCORE records what you built, proves it happened, and notifies when payment is due. A portable contribution ledger for collaborative work."
-        url="https://score-contribution-ledger.lovable.app"
+        url="https://usescore.xyz"
         ogDescription="What if your work kept paying you long after you built it? SCORE makes that possible."
         twitterDescription="What if your work kept paying you long after you built it?"
       />

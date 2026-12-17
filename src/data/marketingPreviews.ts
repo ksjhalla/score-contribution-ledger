@@ -82,7 +82,7 @@ export const conversationCards: ConversationCard[] = [
   {
     icon: "📊",
     quote: "Someone needs to calculate everyone's share.",
-    body: "You spend a week pulling numbers from spreadsheets, email threads, and memory. The investor shouldn't need to trust your summary. They should be able to verify it themselves.",
+    body: "Payment comes in and someone has to work out who gets what. Percentages live in old emails, people remember the deal differently, and every payout turns into a negotiation.",
     resolution: "With SCORE: it calculates and distributes itself.",
   },
   {

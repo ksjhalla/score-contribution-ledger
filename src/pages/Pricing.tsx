@@ -195,7 +195,7 @@ export default function Pricing() {
       <SEO
         title="Pricing — SCORE"
         description="Simple, transparent pricing for SCORE. Start free. Pay when you grow. Cancel any time."
-        url="https://score-contribution-ledger.lovable.app/pricing"
+        url="https://usescore.xyz/pricing"
         ogDescription="Start free with up to 3 contracts. Upgrade to Pro at $29/month for unlimited contracts, triggers, and investor reports."
       />
       <style>{`
