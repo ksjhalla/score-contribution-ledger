@@ -22,6 +22,7 @@ export type Database = {
           properties: Json | null
           session_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           event_name: string
@@ -48,6 +49,7 @@ export type Database = {
           id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           added_at?: string
           attestor_email: string
@@ -87,6 +89,7 @@ export type Database = {
           share_pct: number
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           beneficiary_contact?: string | null
           beneficiary_name: string
@@ -141,6 +144,7 @@ export type Database = {
           trigger_description: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           attestation_required?: boolean
           buyout_multiple?: number | null
@@ -208,6 +212,7 @@ export type Database = {
           submitted_at: string
           use_case: string | null
         }
+        ComputedFields: never
         Insert: {
           email: string
           id?: string
@@ -246,6 +251,7 @@ export type Database = {
           title: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           anchor_id?: string | null
           contract_id: string
@@ -309,6 +315,7 @@ export type Database = {
           created_at: string
           id: string
         }
+        ComputedFields: never
         Insert: {
           anchor_reference: string
           anchored_at?: string
@@ -337,6 +344,7 @@ export type Database = {
           signer_role: Database["public"]["Enums"]["signer_role"]
           signer_user_id: string
         }
+        ComputedFields: never
         Insert: {
           contract_id?: string | null
           id?: string
@@ -384,6 +392,7 @@ export type Database = {
           token: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           attestation_type?: string
           attestor_email?: string | null
@@ -462,6 +471,7 @@ export type Database = {
           user_id: string
           work_description: string
         }
+        ComputedFields: never
         Insert: {
           confidence?: string | null
           contract_id: string
@@ -534,6 +544,7 @@ export type Database = {
           used_at: string | null
           used_by: string | null
         }
+        ComputedFields: never
         Insert: {
           code: string
           created_at?: string
@@ -569,6 +580,7 @@ export type Database = {
           created_at: string
           label: string | null
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           code: string
@@ -591,6 +603,7 @@ export type Database = {
           success: boolean
           user_agent: string | null
         }
+        ComputedFields: never
         Insert: {
           code_attempted?: string | null
           created_at?: string
@@ -615,6 +628,7 @@ export type Database = {
           sort_order: number
           tagline: string | null
         }
+        ComputedFields: never
         Insert: {
           description?: string | null
           key: string
@@ -640,6 +654,7 @@ export type Database = {
           title: string
           trigger_desc: string
         }
+        ComputedFields: never
         Insert: {
           counterparty: string
           entitlement: string
@@ -669,6 +684,7 @@ export type Database = {
           sort_order: number | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           amount_ksh: number
           farmer_id?: string | null
@@ -707,6 +723,7 @@ export type Database = {
           seasons_active: number | null
           total_value_tracked_ksh: number | null
         }
+        ComputedFields: never
         Insert: {
           key?: string
           member_count?: number | null
@@ -735,6 +752,7 @@ export type Database = {
           traceability_pct: number | null
           value_tracked_ksh: number | null
         }
+        ComputedFields: never
         Insert: {
           county?: string
           is_pilot?: boolean
@@ -766,6 +784,7 @@ export type Database = {
           status: string | null
           year: number
         }
+        ComputedFields: never
         Insert: {
           derivative_pct?: number | null
           kaptumo_pool_pct?: number | null
@@ -791,6 +810,7 @@ export type Database = {
           trigger_name: string
           verification_method: string
         }
+        ComputedFields: never
         Insert: {
           confidence: string
           evidence: string
@@ -822,6 +842,7 @@ export type Database = {
           note: string | null
           sort_order: number
         }
+        ComputedFields: never
         Insert: {
           cooperative_key?: string
           id?: string
@@ -849,6 +870,7 @@ export type Database = {
           note: string | null
           revoked_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -876,6 +898,7 @@ export type Database = {
           note: string | null
           payer: string
         }
+        ComputedFields: never
         Insert: {
           audience_key: string
           basis?: string | null
@@ -915,6 +938,7 @@ export type Database = {
           type: Database["public"]["Enums"]["notification_type"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           contract_id?: string | null
           created_at?: string
@@ -961,6 +985,7 @@ export type Database = {
           signer_role: Database["public"]["Enums"]["signer_role"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           anonymised?: boolean
           contributor_id?: string | null
@@ -1017,6 +1042,7 @@ export type Database = {
           settled_amount: number | null
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           contract_id?: string | null
           created_at?: string
@@ -1073,6 +1099,7 @@ export type Database = {
           trigger_id: string
           value: number | null
         }
+        ComputedFields: never
         Insert: {
           auth_failed?: boolean
           id?: string
@@ -1117,6 +1144,7 @@ export type Database = {
           webhook_secret: string | null
           webhook_url: string | null
         }
+        ComputedFields: never
         Insert: {
           confidence?: string | null
           contract_id: string
@@ -1169,6 +1197,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           granted_at?: string
           granted_by?: string | null
@@ -1201,6 +1230,7 @@ export type Database = {
           user_id: string
           work_date: string
         }
+        ComputedFields: never
         Insert: {
           category?: string | null
           created_at?: string
@@ -1245,11 +1275,15 @@ export type Database = {
           total_settled: number | null
           user_id: string | null
         }
+        ComputedFields: never
         Relationships: []
       }
     }
     Functions: {
-      admin_list_signer_roles: { Args: never; Returns: Json }
+      admin_list_signer_roles: {
+        Args: Record<PropertyKey, never>
+        Returns: Json
+      }
       admin_set_signer_role: {
         Args: {
           p_role: Database["public"]["Enums"]["signer_role"]
@@ -1267,10 +1301,13 @@ export type Database = {
         Returns: Json
       }
       current_signer_role: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: Database["public"]["Enums"]["signer_role"]
       }
-      current_user_has_redeemed_invite: { Args: never; Returns: boolean }
+      current_user_has_redeemed_invite: {
+        Args: Record<PropertyKey, never>
+        Returns: boolean
+      }
       effective_stake_pct: {
         Args: {
           p_as_of?: string
@@ -1283,8 +1320,8 @@ export type Database = {
         }
         Returns: number
       }
-      get_admin_stats: { Args: never; Returns: Json }
-      get_admin_user_list: { Args: never; Returns: Json }
+      get_admin_stats: { Args: Record<PropertyKey, never>; Returns: Json }
+      get_admin_user_list: { Args: Record<PropertyKey, never>; Returns: Json }
       get_attestation_by_token: { Args: { p_token: string }; Returns: Json }
       get_public_passport: { Args: { p_contributor_id: string }; Returns: Json }
       get_reminder_job_runs: { Args: { p_limit?: number }; Returns: Json }
@@ -1300,7 +1337,7 @@ export type Database = {
         Args: { p_code: string; p_user_id: string }
         Returns: boolean
       }
-      soft_delete_account: { Args: never; Returns: Json }
+      soft_delete_account: { Args: Record<PropertyKey, never>; Returns: Json }
       submit_attestation: {
         Args: { p_decision: string; p_notes?: string; p_token: string }
         Returns: Json
@@ -1387,12 +1424,12 @@ export type Tables<
   DefaultSchemaTableNameOrOptions extends
     | keyof (DefaultSchema["Tables"] & DefaultSchema["Views"])
     | { schema: keyof DatabaseWithoutInternals },
-  TableName extends DefaultSchemaTableNameOrOptions extends {
+  TableName extends (DefaultSchemaTableNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof (DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"] &
         DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Views"])
-    : never = never,
+    : never) = never,
 > = DefaultSchemaTableNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -1416,11 +1453,11 @@ export type TablesInsert<
   DefaultSchemaTableNameOrOptions extends
     | keyof DefaultSchema["Tables"]
     | { schema: keyof DatabaseWithoutInternals },
-  TableName extends DefaultSchemaTableNameOrOptions extends {
+  TableName extends (DefaultSchemaTableNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"]
-    : never = never,
+    : never) = never,
 > = DefaultSchemaTableNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -1441,11 +1478,11 @@ export type TablesUpdate<
   DefaultSchemaTableNameOrOptions extends
     | keyof DefaultSchema["Tables"]
     | { schema: keyof DatabaseWithoutInternals },
-  TableName extends DefaultSchemaTableNameOrOptions extends {
+  TableName extends (DefaultSchemaTableNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"]
-    : never = never,
+    : never) = never,
 > = DefaultSchemaTableNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -1466,11 +1503,11 @@ export type Enums<
   DefaultSchemaEnumNameOrOptions extends
     | keyof DefaultSchema["Enums"]
     | { schema: keyof DatabaseWithoutInternals },
-  EnumName extends DefaultSchemaEnumNameOrOptions extends {
+  EnumName extends (DefaultSchemaEnumNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[DefaultSchemaEnumNameOrOptions["schema"]]["Enums"]
-    : never = never,
+    : never) = never,
 > = DefaultSchemaEnumNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -1483,11 +1520,11 @@ export type CompositeTypes<
   PublicCompositeTypeNameOrOptions extends
     | keyof DefaultSchema["CompositeTypes"]
     | { schema: keyof DatabaseWithoutInternals },
-  CompositeTypeName extends PublicCompositeTypeNameOrOptions extends {
+  CompositeTypeName extends (PublicCompositeTypeNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[PublicCompositeTypeNameOrOptions["schema"]]["CompositeTypes"]
-    : never = never,
+    : never) = never,
 > = PublicCompositeTypeNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
