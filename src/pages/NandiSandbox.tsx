@@ -186,7 +186,7 @@ const EVENTS: NandiEvent[] = [
     currency: "KES",
     headline: "Kabitet licence royalty received",
     subheadline:
-      "Kabitet Cooperative adopted the anaerobic fermentation technique under licence. First derivative settlement confirmed on-chain and by M-PESA.",
+      "Kabitet Cooperative adopted the anaerobic fermentation technique under licence. First derivative settlement confirmed by M-PESA.",
     status: "Resolved",
     confidence: "High",
     trigger: "Licence execution + adopter's NCE settlement",
@@ -197,7 +197,7 @@ const EVENTS: NandiEvent[] = [
         "3% of Kabitet's premium pool above the NCE floor, under the derivative licence executed 2023-04-14, capped at KES 5,000 per season and decaying 20%/yr.",
       evidence_items: [
         "Executed licence agreement (2023-04-14)",
-        "Technique fingerprint sha256 9b4e2a1c… anchored 2022",
+        "Technique registration record (2022)",
         "M-PESA settlement confirmation",
       ],
       verifier: "Kabitet Cooperative Secretary",
@@ -259,7 +259,7 @@ const VALUE_STREAMS = [
 ];
 
 const MILESTONES: Milestone[] = [
-  { status: "ok", title: "Technique fingerprinted and anchored", meta: "2022 · sha256 9b4e2a1c…" },
+  { status: "ok", title: "Technique registered", meta: "2022" },
   { status: "ok", title: "Three consecutive AA-grade main-crop deliveries", meta: "2022–2024 · 2,210 / 2,440 / 2,780 kg" },
   { status: "ok", title: "Kabitet licence executed and settled", meta: "2023-04-14 · M-PESA confirmed", amount: "KSh 14,200", amountColor: "green" },
   { status: "info", title: "Cheptebo licence executed", meta: "2024-02-22 · awaiting adopter settlement", amount: "KSh 13,800", amountColor: "blue" },
@@ -268,7 +268,7 @@ const MILESTONES: Milestone[] = [
 
 const CONTRIBUTION_BULLETS = [
   "Delivered three consecutive AA-grade main-crop lots to the Kaptumo wet mill — 2,210 kg (2022), 2,440 kg (2023), 2,780 kg (2024).",
-  "Developed an anaerobic fermentation technique, registered as an IP asset (sha256: 9b4e2a1c…, anchored 2022).",
+  "Developed an anaerobic fermentation technique, registered as an IP asset in 2022.",
   "Licensed that technique to two neighbouring cooperatives — Kabitet (2023, received) and Cheptebo (2024, pending).",
   "Sustained 97–100% ripe-cherry quality across every delivery, holding grade factor 1.0 in the apportionment formula.",
   "Triggered the Season 2024 premium at NCE Week 18 · KES 142.40/kg, KES 22.40/kg above the cooperative floor.",
