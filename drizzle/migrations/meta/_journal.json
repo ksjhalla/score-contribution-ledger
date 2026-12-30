@@ -15,6 +15,13 @@
       "when": 1798663520194,
       "tag": "0001_demo_requests_alert_sent_at",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1798672927839,
+      "tag": "0002_restrict_nandi_contracts_contributions_read",
+      "breakpoints": true
     }
   ]
 }
