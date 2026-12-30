@@ -203,6 +203,7 @@ export type Database = {
       }
       demo_requests: {
         Row: {
+          alert_sent_at: string | null
           email: string
           id: string
           message: string | null
@@ -214,6 +215,7 @@ export type Database = {
         }
         ComputedFields: never
         Insert: {
+          alert_sent_at?: string | null
           email: string
           id?: string
           message?: string | null
@@ -224,6 +226,7 @@ export type Database = {
           use_case?: string | null
         }
         Update: {
+          alert_sent_at?: string | null
           email?: string
           id?: string
           message?: string | null

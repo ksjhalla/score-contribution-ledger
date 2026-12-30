@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, FormEvent, Fragment } from "react";
 import { Link } from "react-router-dom";
 import { Loader2 } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
+import { sendDemoRequestAlert } from "@/lib/demoRequestAlert";
 import { z } from "zod";
 import { toast } from "sonner";
 import { conversationCards, type ConversationCard } from "@/data/marketingPreviews";
@@ -308,7 +309,9 @@ export default function Index() {
       return;
     }
     setSubmitting(true);
+    const requestId = crypto.randomUUID();
     const { error } = await supabase.from("demo_requests").insert({
+      id: requestId,
       name: parsed.data.name,
       email: parsed.data.email,
       organisation: parsed.data.organisation || null,
@@ -326,6 +329,8 @@ export default function Index() {
       use_case: parsed.data.use_case,
       has_message: (parsed.data.message?.length ?? 0) > 0,
     });
+    // Best-effort internal alert; never blocks or breaks the confirmation.
+    void sendDemoRequestAlert(requestId);
     setSubmittedName(parsed.data.name);
     setSubmitted(true);
   };

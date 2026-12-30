@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { Loader2 } from "lucide-react";
 import { z } from "zod";
 import { supabase } from "@/integrations/supabase/client";
+import { sendDemoRequestAlert } from "@/lib/demoRequestAlert";
 import { SEO } from "@/components/SEO";
 import { trackEvent } from "@/lib/analytics";
 
@@ -205,7 +206,9 @@ export default function Coffee() {
       return;
     }
     setSubmitting(true);
+    const requestId = crypto.randomUUID();
     const { error } = await supabase.from("demo_requests").insert({
+      id: requestId,
       name: parsed.data.name,
       email: parsed.data.email,
       organisation: parsed.data.organisation || null,
@@ -220,6 +223,8 @@ export default function Coffee() {
       return;
     }
     trackEvent("demo_request_submitted", { use_case: parsed.data.use_case, source: "coffee_case_study" });
+    // Best-effort internal alert; never blocks or breaks the confirmation.
+    void sendDemoRequestAlert(requestId);
     setSubmittedName(parsed.data.name);
     setSubmitted(true);
   };

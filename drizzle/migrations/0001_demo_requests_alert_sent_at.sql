@@ -1,0 +1,2 @@
+ALTER TABLE public.demo_requests ADD COLUMN IF NOT EXISTS alert_sent_at timestamptz;
+COMMENT ON COLUMN public.demo_requests.alert_sent_at IS 'When the internal owner alert email for this request was sent; NULL = not sent yet.';
